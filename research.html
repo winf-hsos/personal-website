@@ -35,6 +35,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
 <link href="./images/favicon.svg" rel="icon" type="image/svg+xml">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
@@ -76,10 +78,96 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-talks .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-date','listing-when','listing-venue','listing-links',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
+      
+      searchColumns: ["listing-title","listing-date","listing-when","listing-venue","listing-links"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-talks'] = new List('listing-talks', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-media .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-date','listing-when','listing-venue','listing-links',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
+      
+      searchColumns: ["listing-title","listing-date","listing-when","listing-venue","listing-links"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-media'] = new List('listing-media', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  </script>
 <script data-goatcounter="https://nmeseth.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
 <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="./images/apple-touch-icon.png">
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -313,8 +401,11 @@ ul.task-list li input[type="checkbox"] {
   <ul class="collapse">
   <li><a href="#flex3-anywhere-anytime-any-language" id="toc-flex3-anywhere-anytime-any-language" class="nav-link" data-scroll-target="#flex3-anywhere-anytime-any-language">FLEX<sup>3</sup> – Anywhere, Anytime, Any Language</a></li>
   <li><a href="#inverbio" id="toc-inverbio" class="nav-link" data-scroll-target="#inverbio">InVerBio</a></li>
+  <li><a href="#simbo-bayesian-optimization-for-simulation-models" id="toc-simbo-bayesian-optimization-for-simulation-models" class="nav-link" data-scroll-target="#simbo-bayesian-optimization-for-simulation-models">SimBO – Bayesian Optimization for Simulation Models</a></li>
+  <li><a href="#campusbier-and-food-future-lab" id="toc-campusbier-and-food-future-lab" class="nav-link" data-scroll-target="#campusbier-and-food-future-lab">Campusbier and Food Future Lab</a></li>
   </ul></li>
   <li><a href="#publications" id="toc-publications" class="nav-link" data-scroll-target="#publications">Publications</a></li>
+  <li><a href="#talks" id="toc-talks" class="nav-link" data-scroll-target="#talks">Talks</a></li>
   <li><a href="#news-media" id="toc-news-media" class="nav-link" data-scroll-target="#news-media">News &amp; Media</a></li>
   <li><a href="#thesis-supervision" id="toc-thesis-supervision" class="nav-link" data-scroll-target="#thesis-supervision">Thesis Supervision</a></li>
   </ul>
@@ -364,10 +455,27 @@ ul.task-list li input[type="checkbox"] {
 <li><a href="https://www.hs-osnabrueck.de/inverbio/">Project Website</a></li>
 </ul>
 </section>
+<section id="simbo-bayesian-optimization-for-simulation-models" class="level3">
+<h3 class="anchored" data-anchor-id="simbo-bayesian-optimization-for-simulation-models">SimBO – Bayesian Optimization for Simulation Models</h3>
+<p>Together with my doctoral student Philipp Zmijewski, I work on simulation-based optimization with Bayesian methods, for example to find good parameters for material requirements planning. In 2023, the KickStart@HSOS program funded a first prototype of an easy-to-use optimization-as-a-service tool.</p>
+<ul>
+<li><a href="https://winf-hsos.github.io/paper-parameter-opt-mrp-bo/">Paper Website</a></li>
+<li><a href="https://www.hs-osnabrueck.de/nachrichten/?cHash=aae42a6d7afebd3f270534031837a64c&amp;tx_news_pi1%5Baction%5D=detail&amp;tx_news_pi1%5Bcontroller%5D=News&amp;tx_news_pi1%5Bnews%5D=11665">KickStart Funding</a></li>
+</ul>
+</section>
+<section id="campusbier-and-food-future-lab" class="level3">
+<h3 class="anchored" data-anchor-id="campusbier-and-food-future-lab">Campusbier and Food Future Lab</h3>
+<p>Campusbier is the university’s own beer, and students take part in everything from brewing to selling it in the online shop. I look after the digital side, from the web shop to the processes behind it. My research on AI in food retail uses the real-world lab <em>Markt &amp; Gesellschaft</em> of the Food Future Lab as its testing ground.</p>
+<ul>
+<li><a href="https://campusbier.de/pages/unser-team">Campusbier Team</a></li>
+<li><a href="https://www.hs-osnabrueck.de/food-future-lab/reallabor-markt-gesellschaft/">Food Future Lab: Real-World Lab Markt &amp; Gesellschaft</a></li>
+</ul>
+</section>
 </section>
 <section id="publications" class="level2">
 <h2 class="anchored" data-anchor-id="publications">Publications</h2>
 <ul>
+<li><p><strong>Meseth, N.</strong>, &amp; Zmijewski, P. “Bayessche Optimierung am Beispiel der Materialbedarfsplanung mit MRP.” In F. Herrmann et al.&nbsp;(Eds.), edited volume, forthcoming (2027).</p></li>
 <li><p><strong>Meseth, N.</strong>, &amp; Zmijewski, P. “KI-Assistenten – die Zukunft des smarten Einkaufs?” <em>Wissen Hoch N</em> (2025). <a href="https://doi.org/10.60479/T9KE-KJ76">doi:10.60479/T9KE-KJ76</a></p></li>
 <li><p>Hömmen, E., <strong>Meseth, N.</strong>, &amp; Zmijewski, P. “Ein Framework für den Einsatz generativer KI-Modelle zur Erzeugung von Lebensmittelverpackungsdesigns” (2024). <a href="https://doi.org/10.48769/OPUS-6762">doi:10.48769/OPUS-6762</a></p></li>
 <li><p>Zmijewski, P., &amp; <strong>Meseth, N.</strong> “Optimierung einer stochastischen MRP-Simulation unter Anwendung der Bayes’schen Optimierung.” <em>20. ASIM Fachtagung Simulation in Produktion und Logistik</em> (2023), p.&nbsp;373. <a href="https://doi.org/10.22032/DBT.57779">doi:10.22032/DBT.57779</a></p></li>
@@ -379,11 +487,117 @@ ul.task-list li input[type="checkbox"] {
 <li><p><strong>Meseth, N.</strong>, Kirchhof, P., &amp; Witte, T. “An XML-Based Language for DEVS Components.” <em>2008 Winter Simulation Conference (WSC)</em> (2008), p.&nbsp;2948. <a href="https://doi.org/10.1109/WSC.2008.4736438">doi:10.1109/WSC.2008.4736438</a></p></li>
 </ul>
 </section>
+<section id="talks" class="level2">
+<h2 class="anchored" data-anchor-id="talks">Talks</h2>
+<div id="listing-talks" class="quarto-listing quarto-listing-container-custom">
+<ul class="activity-list list">
+<li data-index="0" data-listing-date-sort="1800399600000">
+<span class="activity-when">20 Jan 2027</span>
+<div class="activity-body">
+<span class="activity-title">FLEX³ – Einsatz von KI für einen flexibleren Zugang zu Lehrveranstaltungen</span><span class="activity-venue">CampusDialog, Osnabrück University of Applied Sciences (online, upcoming)</span><span class="activity-links"><a href="https://www.hs-osnabrueck.de/learningcenter/fuer-lehrende/campusdialog/">Event</a></span>
+</div>
+</li>
+<li data-index="1" data-listing-date-sort="1780264800000">
+<span class="activity-when">June 2026</span>
+<div class="activity-body">
+<span class="activity-title">KI-Agenten in der Kommunikation</span><span class="activity-venue">Symposium on Agricultural and Food Communication, Osnabrück University of Applied Sciences</span><span class="activity-links"><a href="https://agris.fao.org/search/en/providers/125244/records/6aac03f367233b48113bcd23">Discussion paper</a><a href="https://de.linkedin.com/posts/nicolasmeseth_ki-agenten-kommunikation-activity-7472529293806297088-rsyH">LinkedIn</a></span>
+</div>
+</li>
+<li data-index="2" data-listing-date-sort="1748296800000">
+<span class="activity-when">27 May 2025</span>
+<div class="activity-body">
+<span class="activity-title">KI-basierte Einkaufsassistenten</span><span class="activity-venue">AI Month of the eLearning Competence Center, Osnabrück University of Applied Sciences</span><span class="activity-links"><a href="https://www.hs-osnabrueck.de/fileadmin/HSOS/Homepages/eLCC/KI-Monat/KI-basierte_Einkaufsassistenten.pdf">Slides</a></span>
+</div>
+</li>
+<li data-index="3" data-listing-date-sort="1742425200000">
+<span class="activity-when">20 Mar 2025</span>
+<div class="activity-body">
+<span class="activity-title">Wasserkefir und KI</span><span class="activity-venue">Science Slam, Meppen</span><span class="activity-links"><a href="https://www.youtube.com/watch?v=lqFtqrcBd2E">Video</a><a href="https://www.hs-osnabrueck.de/growth/growth-aktuell/rueckblick/">Review</a></span>
+</div>
+</li>
+<li data-index="4" data-listing-date-sort="1700780400000">
+<span class="activity-when">24 Nov 2023</span>
+<div class="activity-body">
+<span class="activity-title">ChatGPT für mein Modul: Ein domänenspezifischer Tutor für Studierende</span><span class="activity-venue">Workshop with Philipp Zmijewski, Teaching and Learning Conference 2023, Osnabrück University of Applied Sciences</span><span class="activity-links"><a href="https://www.hs-osnabrueck.de/fileadmin/HSOS/Homepages/LearningCenter/LLK_2023/Abstract_WorkshopB4_ChatGPT_fuer_mein_Modul.pdf">Abstract</a><a href="https://www.hs-osnabrueck.de/fileadmin/HSOS/Homepages/LearningCenter/LLK_2023/2023-11_-_ChatGPT_fuer_mein_Modul.pdf">Slides</a></span>
+</div>
+</li>
+<li data-index="5" data-listing-date-sort="1636066800000">
+<span class="activity-when">5 Nov 2021</span>
+<div class="activity-body">
+<span class="activity-title">Asynchrone Zusammenarbeit und Feedback in digitalen Lehrformaten – Erfahrungen und Praxisbeispiele</span><span class="activity-venue">Teaching and Learning Conference 2021, Osnabrück University of Applied Sciences</span><span class="activity-links"><a href="https://www.hs-osnabrueck.de/fileadmin/HSOS/Homepages/LearningCenter/LLK_2021/2021_-_LLK_-_Asynchrone_Zusammenarbeit_und_Feedback_in_digitalen_Lehrformaten_-__Erfahrungen_und_Praxisbeispiele__2_.pdf">Slides</a></span>
+</div>
+</li>
+<li data-index="6" data-listing-date-sort="1553727600000">
+<span class="activity-when">28 Mar 2019</span>
+<div class="activity-body">
+<span class="activity-title">Filterblasen in der Landwirtschaft? Ein Blick auf die Daten am Beispiel von Twitter</span><span class="activity-venue">Conference „Die Agrarwirtschaft in der Filterblase“, University of Vechta</span><span class="activity-links"><a href="https://www.uni-vechta.de/fileadmin/user_upload/Transformationsforschung_agrar/Projekte/AgriFood/AgriFood_Filterblase_Tagungsband.pdf#page=15">Proceedings, p.&nbsp;15</a><a href="https://www.gabot.de/mehr/dossiers/xylella/news-xylella/agrarwirtschaft-verzerren-twitter-google-und-co-unsere-sichtweisen-397262.html">Report (GABOT)</a></span>
+</div>
+</li>
+</ul>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</section>
 <section id="news-media" class="level2">
 <h2 class="anchored" data-anchor-id="news-media">News &amp; Media</h2>
-<ul>
-<li><a href="https://www.noz.de/lokales/osnabrueck/artikel/einkaufen-mit-ki-der-smart-store-farmely-in-osnabrueck-im-test-49483420">Sieht so die Zukunft aus? Einkaufen mit KI im Selbsttest im Farmely-Shop in Osnabrück</a></li>
+<div id="listing-media" class="quarto-listing quarto-listing-container-custom">
+<ul class="activity-list list">
+<li data-index="0" data-listing-date-sort="1763247600000">
+<span class="activity-when">Nov 2025</span>
+<div class="activity-body">
+<span class="activity-title">Sieht so die Zukunft aus? Einkaufen mit KI im Selbsttest im Farmely-Shop in Osnabrück</span><span class="activity-venue">Neue Osnabrücker Zeitung</span><span class="activity-links"><a href="https://www.noz.de/lokales/osnabrueck/artikel/einkaufen-mit-ki-der-smart-store-farmely-in-osnabrueck-im-test-49483420">Article</a></span>
+</div>
+</li>
+<li data-index="1" data-listing-date-sort="1761606000000">
+<span class="activity-when">Oct 2025</span>
+<div class="activity-body">
+<span class="activity-title">Digitale Helfer im Praxistest: Hochschule Osnabrück startet KI-Einkaufsassistenten im Smart Store</span><span class="activity-venue">Osnabrück University of Applied Sciences</span><span class="activity-links"><a href="https://www.hs-osnabrueck.de/nachrichten/2025/10/digitale-helfer-im-praxistest-hochschule-osnabrueck-startet-ki-einkaufsassistenten-im-smart-store/">News</a></span>
+</div>
+</li>
+<li data-index="2" data-listing-date-sort="1709247600000">
+<span class="activity-when">Mar 2024</span>
+<div class="activity-body">
+<span class="activity-title">KI in Forschung und Lehre: Hochschule Osnabrück eröffnet eigenes Cluster für Hochleistungsrechnen</span><span class="activity-venue">Osnabrück University of Applied Sciences</span><span class="activity-links"><a href="https://www.hs-osnabrueck.de/nachrichten/2024/03/ki-in-forschung-und-lehre-hochschule-osnabrueck-eroeffnet-eigenes-cluster-fuer-hochleistungsrechnen/">News</a></span>
+</div>
+</li>
+<li data-index="3" data-listing-date-sort="1701990000000">
+<span class="activity-when">Dec 2023</span>
+<div class="activity-body">
+<span class="activity-title">Erste KickStart@HSOS Prototypenförderungen vergeben</span><span class="activity-venue">Osnabrück University of Applied Sciences</span><span class="activity-links"><a href="https://www.hs-osnabrueck.de/nachrichten/?cHash=aae42a6d7afebd3f270534031837a64c&amp;tx_news_pi1%5Baction%5D=detail&amp;tx_news_pi1%5Bcontroller%5D=News&amp;tx_news_pi1%5Bnews%5D=11665">News</a></span>
+</div>
+</li>
+<li data-index="4" data-listing-date-sort="1630447200000">
+<span class="activity-when">Sep 2021</span>
+<div class="activity-body">
+<span class="activity-title">50 Jahre Hochschule Osnabrück: Campusbier in der Jubiläumsedition</span><span class="activity-venue">Osnabrück University of Applied Sciences</span><span class="activity-links"><a href="https://www.hs-osnabrueck.de/wir/fakultaeten/mkt/nachrichten/nachrichten-mkt/2021/09/50-jahre-hochschule-osnabrueck-campusbier-in-der-jubilaeumsedition-ab-jetzt-erhaeltlich/">News</a></span>
+</div>
+</li>
+<li data-index="5" data-listing-date-sort="1606777200000">
+<span class="activity-when">Dec 2020</span>
+<div class="activity-body">
+<span class="activity-title">Campusbier-Weihnachtsboxen</span><span class="activity-venue">Press release, Osnabrück University of Applied Sciences</span><span class="activity-links"><a href="https://www.hs-osnabrueck.de/fileadmin/HSOS/Homepages/Food_Future/pdf/20-12-01_Hochschule-Osnabrueck_Campusbier-Weihnachtsboxen.pdf">PDF</a></span>
+</div>
+</li>
+<li data-index="6" data-listing-date-sort="1602453600000">
+<span class="activity-when">Oct 2020</span>
+<div class="activity-body">
+<span class="activity-title">Zum Glück zurück nach Osnabrück</span><span class="activity-venue">Portrait, Typisch Osnabrück</span><span class="activity-links"><a href="https://www.typisch-osnabrueck.de/archiv-und-was-machst-du-so/zum-glueck-zurueck-nach-osnabrueck/">Article</a></span>
+</div>
+</li>
+<li data-index="7" data-listing-date-sort="1588284000000">
+<span class="activity-when">May 2020</span>
+<div class="activity-body">
+<span class="activity-title">Campusbier per Lastenrad</span><span class="activity-venue">News-Blast</span><span class="activity-links"><a href="https://www.news-blast.com/2020/05/campusbier-per-lastenrad/">Article</a></span>
+</div>
+</li>
+<li data-index="8" data-listing-date-sort="1587506400000">
+<span class="activity-when">Apr 2020</span>
+<div class="activity-body">
+<span class="activity-title">„E-Mails sind mir zu unflexibel.“</span><span class="activity-venue">Podcast Hochschulstimmen, episode 14</span><span class="activity-links"><a href="https://hochschulstimmen.podigee.io/14-neue-episode">Listen</a></span>
+</div>
+</li>
 </ul>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
 </section>
 <section id="thesis-supervision" class="level2">
 <h2 class="anchored" data-anchor-id="thesis-supervision">Thesis Supervision</h2>
@@ -604,6 +818,7 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
+
 
 
 </section>
