@@ -1,0 +1,3 @@
+<ul class="activity-list list">
+<% for (const item of items) { %><li <%= metadataAttrs(item) %>><span class="activity-when"><%= item.when %></span><div class="activity-body"><span class="activity-title"><%= item.title %></span><% if (item.venue) { %><span class="activity-venue"><%= item.venue %></span><% } %><% if (item.links) { %><span class="activity-links"><% for (const link of item.links) { %><a href="<%= link.href %>"><%= link.text %></a><% } %></span><% } %></div></li>
+<% } %></ul>

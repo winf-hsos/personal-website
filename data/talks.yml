@@ -1,0 +1,69 @@
+# Talks, newest first on the page (the listing sorts by date).
+# One entry per talk. "date" is only for sorting; "when" is what the page
+# shows, so a talk whose exact day is not documented can say "June 2026".
+# Titles stay in the language the talk was given in.
+# Sources: the public pages linked in each entry (checked 2026-12-16).
+
+- title: "FLEX³ – Einsatz von KI für einen flexibleren Zugang zu Lehrveranstaltungen"
+  date: 2027-01-20
+  when: "20 Jan 2027"
+  venue: "CampusDialog, Osnabrück University of Applied Sciences (online, upcoming)"
+  links:
+    - text: "Event"
+      href: "https://www.hs-osnabrueck.de/learningcenter/fuer-lehrende/campusdialog/"
+
+- title: "KI-Agenten in der Kommunikation"
+  date: 2026-06-01
+  when: "June 2026"
+  venue: "Symposium on Agricultural and Food Communication, Osnabrück University of Applied Sciences"
+  links:
+    - text: "Discussion paper"
+      href: "https://agris.fao.org/search/en/providers/125244/records/6aac03f367233b48113bcd23"
+    - text: "LinkedIn"
+      href: "https://de.linkedin.com/posts/nicolasmeseth_ki-agenten-kommunikation-activity-7472529293806297088-rsyH"
+
+- title: "KI-basierte Einkaufsassistenten"
+  date: 2025-05-27
+  when: "27 May 2025"
+  venue: "AI Month of the eLearning Competence Center, Osnabrück University of Applied Sciences"
+  links:
+    - text: "Slides"
+      href: "https://www.hs-osnabrueck.de/fileadmin/HSOS/Homepages/eLCC/KI-Monat/KI-basierte_Einkaufsassistenten.pdf"
+
+- title: "Wasserkefir und KI"
+  date: 2025-03-20
+  when: "20 Mar 2025"
+  venue: "Science Slam, Meppen"
+  links:
+    - text: "Video"
+      href: "https://www.youtube.com/watch?v=lqFtqrcBd2E"
+    - text: "Review"
+      href: "https://www.hs-osnabrueck.de/growth/growth-aktuell/rueckblick/"
+
+- title: "ChatGPT für mein Modul: Ein domänenspezifischer Tutor für Studierende"
+  date: 2023-11-24
+  when: "24 Nov 2023"
+  venue: "Workshop with Philipp Zmijewski, Teaching and Learning Conference 2023, Osnabrück University of Applied Sciences"
+  links:
+    - text: "Abstract"
+      href: "https://www.hs-osnabrueck.de/fileadmin/HSOS/Homepages/LearningCenter/LLK_2023/Abstract_WorkshopB4_ChatGPT_fuer_mein_Modul.pdf"
+    - text: "Slides"
+      href: "https://www.hs-osnabrueck.de/fileadmin/HSOS/Homepages/LearningCenter/LLK_2023/2023-11_-_ChatGPT_fuer_mein_Modul.pdf"
+
+- title: "Asynchrone Zusammenarbeit und Feedback in digitalen Lehrformaten – Erfahrungen und Praxisbeispiele"
+  date: 2021-11-05
+  when: "5 Nov 2021"
+  venue: "Teaching and Learning Conference 2021, Osnabrück University of Applied Sciences"
+  links:
+    - text: "Slides"
+      href: "https://www.hs-osnabrueck.de/fileadmin/HSOS/Homepages/LearningCenter/LLK_2021/2021_-_LLK_-_Asynchrone_Zusammenarbeit_und_Feedback_in_digitalen_Lehrformaten_-__Erfahrungen_und_Praxisbeispiele__2_.pdf"
+
+- title: "Filterblasen in der Landwirtschaft? Ein Blick auf die Daten am Beispiel von Twitter"
+  date: 2019-03-28
+  when: "28 Mar 2019"
+  venue: "Conference „Die Agrarwirtschaft in der Filterblase“, University of Vechta"
+  links:
+    - text: "Proceedings, p. 15"
+      href: "https://www.uni-vechta.de/fileadmin/user_upload/Transformationsforschung_agrar/Projekte/AgriFood/AgriFood_Filterblase_Tagungsband.pdf#page=15"
+    - text: "Report (GABOT)"
+      href: "https://www.gabot.de/mehr/dossiers/xylella/news-xylella/agrarwirtschaft-verzerren-twitter-google-und-co-unsere-sichtweisen-397262.html"

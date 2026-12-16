@@ -29,6 +29,6 @@ Furthermore, I offer the following courses in co-supervision with two colleagues
 
 My teaching material is on the Hands-on Computer Science platform, freely accessible and without signing in, for self-study and alongside my lectures. It has three parts:
 
-- [Hands-on Computer Science](https://hands-on-computer-science.de/cs/en/) with lessons, experiments and stories about computer science, including the [LiFi Project](https://hands-on-computer-science.de/cs/en/projects/lifi/) from *Digitization and Programming*.
+- [Hands-on Computer Science](https://hands-on-computer-science.de/cs/en/) with lessons and experiments on computer science, including the [LiFi Project](https://hands-on-computer-science.de/cs/en/projects/lifi/) from *Digitization and Programming*.
 - [Hands-on Artificial Intelligence](https://hands-on-computer-science.de/ai/en/), which explains what an AI agent does and why, from the language model through training to learning from data.
 - [Hands-on Data Science](https://hands-on-computer-science.de/ds/en/) on asking, preparing, showing and explaining data with R, Python and language models.

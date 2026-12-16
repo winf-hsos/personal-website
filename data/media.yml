@@ -1,0 +1,76 @@
+# News and media reports, newest first on the page (the listing sorts by
+# date). "date" is only for sorting; "when" is what the page shows.
+# Titles stay in the language of the report.
+# Sources: the public pages linked in each entry (checked 2026-12-16).
+
+- title: "Sieht so die Zukunft aus? Einkaufen mit KI im Selbsttest im Farmely-Shop in Osnabrück"
+  date: 2025-11-16
+  when: "Nov 2025"
+  venue: "Neue Osnabrücker Zeitung"
+  links:
+    - text: "Article"
+      href: "https://www.noz.de/lokales/osnabrueck/artikel/einkaufen-mit-ki-der-smart-store-farmely-in-osnabrueck-im-test-49483420"
+
+- title: "Digitale Helfer im Praxistest: Hochschule Osnabrück startet KI-Einkaufsassistenten im Smart Store"
+  date: 2025-10-28
+  when: "Oct 2025"
+  venue: "Osnabrück University of Applied Sciences"
+  links:
+    - text: "News"
+      href: "https://www.hs-osnabrueck.de/nachrichten/2025/10/digitale-helfer-im-praxistest-hochschule-osnabrueck-startet-ki-einkaufsassistenten-im-smart-store/"
+
+- title: "KI in Forschung und Lehre: Hochschule Osnabrück eröffnet eigenes Cluster für Hochleistungsrechnen"
+  date: 2024-03-01
+  when: "Mar 2024"
+  venue: "Osnabrück University of Applied Sciences"
+  links:
+    - text: "News"
+      href: "https://www.hs-osnabrueck.de/nachrichten/2024/03/ki-in-forschung-und-lehre-hochschule-osnabrueck-eroeffnet-eigenes-cluster-fuer-hochleistungsrechnen/"
+
+- title: "Erste KickStart@HSOS Prototypenförderungen vergeben"
+  date: 2023-12-08
+  when: "Dec 2023"
+  venue: "Osnabrück University of Applied Sciences"
+  links:
+    - text: "News"
+      href: "https://www.hs-osnabrueck.de/nachrichten/?cHash=aae42a6d7afebd3f270534031837a64c&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=11665"
+
+- title: "50 Jahre Hochschule Osnabrück: Campusbier in der Jubiläumsedition"
+  date: 2021-09-01
+  when: "Sep 2021"
+  venue: "Osnabrück University of Applied Sciences"
+  links:
+    - text: "News"
+      href: "https://www.hs-osnabrueck.de/wir/fakultaeten/mkt/nachrichten/nachrichten-mkt/2021/09/50-jahre-hochschule-osnabrueck-campusbier-in-der-jubilaeumsedition-ab-jetzt-erhaeltlich/"
+
+- title: "Campusbier-Weihnachtsboxen"
+  date: 2020-12-01
+  when: "Dec 2020"
+  venue: "Press release, Osnabrück University of Applied Sciences"
+  links:
+    - text: "PDF"
+      href: "https://www.hs-osnabrueck.de/fileadmin/HSOS/Homepages/Food_Future/pdf/20-12-01_Hochschule-Osnabrueck_Campusbier-Weihnachtsboxen.pdf"
+
+- title: "Zum Glück zurück nach Osnabrück"
+  date: 2020-10-12
+  when: "Oct 2020"
+  venue: "Portrait, Typisch Osnabrück"
+  links:
+    - text: "Article"
+      href: "https://www.typisch-osnabrueck.de/archiv-und-was-machst-du-so/zum-glueck-zurueck-nach-osnabrueck/"
+
+- title: "Campusbier per Lastenrad"
+  date: 2020-05-01
+  when: "May 2020"
+  venue: "News-Blast"
+  links:
+    - text: "Article"
+      href: "https://www.news-blast.com/2020/05/campusbier-per-lastenrad/"
+
+- title: "„E-Mails sind mir zu unflexibel.“"
+  date: 2020-04-22
+  when: "Apr 2020"
+  venue: "Podcast Hochschulstimmen, episode 14"
+  links:
+    - text: "Listen"
+      href: "https://hochschulstimmen.podigee.io/14-neue-episode"

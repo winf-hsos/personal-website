@@ -24,3 +24,9 @@ description: "Summary of the Curriculum Vitae of Prof. Dr. Nicolas Meseth"
 - **2003** — Information Systems, University of South Florida
 
 - **2001–2006** — M.Sc. in Information Systems, Osnabrück University
+
+## Awards
+
+- **2026** — Future Skills Teaching Award, Osnabrück University of Applied Sciences: recognized as one of the five finalists ([announcement](https://www.hs-osnabrueck.de/nachrichten/2026/12/hochschule-osnabrueck-verleiht-lehrpreis-an-prof-dr-christof-radewagen/))
+
+- **2012** — GFFW Award for the dissertation *XML-based DEVS Modeling and Interpretation* ([list of awards](https://gffw.de/foerderpreise/))

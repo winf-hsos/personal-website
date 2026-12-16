@@ -1,6 +1,27 @@
 ---
 title: "Research"
 description: "Current research activities of Prof. Dr. Nicolas Meseth. Includes projects, publications, talks, and thesis supervision."
+# Talks and media reports come from data/*.yml; one entry there is one line
+# here. activity-list.ejs draws them as a compact list: "when" is shown,
+# "date" only sorts, "links" is a list of {text, href}. Two traps in the
+# template: Quarto's engine rejects the EJS comment tag, and its output is
+# read as Markdown, so an indented line becomes a code block -- each item
+# therefore stands on a single unindented line.
+listing:
+  - id: talks
+    contents: data/talks.yml
+    template: activity-list.ejs
+    sort: "date desc"
+    page-size: 200
+    sort-ui: false
+    filter-ui: false
+  - id: media
+    contents: data/media.yml
+    template: activity-list.ejs
+    sort: "date desc"
+    page-size: 200
+    sort-ui: false
+    filter-ui: false
 ---
 
 ## Projects
@@ -17,7 +38,23 @@ Within this project, my team and I explore how an AI-based virtual shopping assi
 
 - [Project Website](https://www.hs-osnabrueck.de/inverbio/)
 
+### SimBO – Bayesian Optimization for Simulation Models
+
+Together with my doctoral student Philipp Zmijewski, I work on simulation-based optimization with Bayesian methods, for example to find good parameters for material requirements planning. In 2023, the KickStart@HSOS program funded a first prototype of an easy-to-use optimization-as-a-service tool.
+
+- [Paper Website](https://winf-hsos.github.io/paper-parameter-opt-mrp-bo/)
+- [KickStart Funding](https://www.hs-osnabrueck.de/nachrichten/?cHash=aae42a6d7afebd3f270534031837a64c&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=11665)
+
+### Campusbier and Food Future Lab
+
+Campusbier is the university's own beer, and students take part in everything from brewing to selling it in the online shop. I look after the digital side, from the web shop to the processes behind it. My research on AI in food retail uses the real-world lab *Markt & Gesellschaft* of the Food Future Lab as its testing ground.
+
+- [Campusbier Team](https://campusbier.de/pages/unser-team)
+- [Food Future Lab: Real-World Lab Markt & Gesellschaft](https://www.hs-osnabrueck.de/food-future-lab/reallabor-markt-gesellschaft/)
+
 ## Publications
+
+- **Meseth, N.**, & Zmijewski, P. “Bayessche Optimierung am Beispiel der Materialbedarfsplanung mit MRP.” In F. Herrmann et al. (Eds.), edited volume, forthcoming (2027).
 
 - **Meseth, N.**, & Zmijewski, P. “KI-Assistenten – die Zukunft des smarten Einkaufs?” *Wissen Hoch N* (2025). [doi:10.60479/T9KE-KJ76](https://doi.org/10.60479/T9KE-KJ76)
 
@@ -38,9 +75,15 @@ Within this project, my team and I explore how an AI-based virtual shopping assi
 - **Meseth, N.**, Kirchhof, P., & Witte, T. “An XML-Based Language for DEVS Components.” *2008 Winter Simulation Conference (WSC)* (2008), p. 2948. [doi:10.1109/WSC.2008.4736438](https://doi.org/10.1109/WSC.2008.4736438)
 
 
+## Talks
+
+::: {#talks}
+:::
+
 ## News & Media
 
-- [Sieht so die Zukunft aus? Einkaufen mit KI im Selbsttest im Farmely-Shop in Osnabrück](https://www.noz.de/lokales/osnabrueck/artikel/einkaufen-mit-ki-der-smart-store-farmely-in-osnabrueck-im-test-49483420)
+::: {#media}
+:::
 
 ## Thesis Supervision
 

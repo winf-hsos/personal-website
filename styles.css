@@ -220,6 +220,56 @@ strong, b {
   border-bottom: 2px solid var(--bs-body-color);
 }
 
+/* Talks and media reports on the research page (activity-list.ejs):
+   date on the left, title, venue and links on the right. */
+.activity-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem;
+}
+
+.activity-list li {
+  display: grid;
+  grid-template-columns: 6.5rem minmax(0, 1fr);
+  gap: 0 1rem;
+  padding: 0.7rem 0;
+  border-top: 1px solid var(--bs-border-color);
+}
+
+.activity-when {
+  color: var(--bs-secondary-color);
+  font-variant-numeric: tabular-nums;
+  font-size: 0.95rem;
+}
+
+.activity-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.activity-title {
+  font-weight: 600;
+}
+
+.activity-venue {
+  color: var(--bs-secondary-color);
+  font-size: 0.95rem;
+}
+
+.activity-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1rem;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 640px) {
+  .activity-list li {
+    grid-template-columns: 1fr;
+  }
+}
+
 .quarto-video iframe,
 main video {
   border-radius: 10px;
