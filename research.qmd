@@ -38,20 +38,6 @@ Within this project, my team and I explore how an AI-based virtual shopping assi
 
 - [Project Website](https://www.hs-osnabrueck.de/inverbio/)
 
-### SimBO – Bayesian Optimization for Simulation Models
-
-Together with my doctoral student Philipp Zmijewski, I work on simulation-based optimization with Bayesian methods, for example to find good parameters for material requirements planning. In 2023, the KickStart@HSOS program funded a first prototype of an easy-to-use optimization-as-a-service tool.
-
-- [Paper Website](https://winf-hsos.github.io/paper-parameter-opt-mrp-bo/)
-- [KickStart Funding](https://www.hs-osnabrueck.de/nachrichten/?cHash=aae42a6d7afebd3f270534031837a64c&tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=11665)
-
-### Campusbier and Food Future Lab
-
-Campusbier is the university's own beer, and students take part in everything from brewing to selling it in the online shop. I look after the digital side, from the web shop to the processes behind it. My research on AI in food retail uses the real-world lab *Markt & Gesellschaft* of the Food Future Lab as its testing ground.
-
-- [Campusbier Team](https://campusbier.de/pages/unser-team)
-- [Food Future Lab: Real-World Lab Markt & Gesellschaft](https://www.hs-osnabrueck.de/food-future-lab/reallabor-markt-gesellschaft/)
-
 ## Publications
 
 - **Meseth, N.**, & Zmijewski, P. “Bayessche Optimierung am Beispiel der Materialbedarfsplanung mit MRP.” In F. Herrmann et al. (Eds.), edited volume, forthcoming (2027).
@@ -84,6 +70,12 @@ Campusbier is the university's own beer, and students take part in everything fr
 
 ::: {#media}
 :::
+
+## More on the Web
+
+- [Paper website: Bayesian optimization for material requirements planning](https://winf-hsos.github.io/paper-parameter-opt-mrp-bo/)
+- [Campusbier team](https://campusbier.de/pages/unser-team)
+- [Food Future Lab: Real-World Lab Markt & Gesellschaft](https://www.hs-osnabrueck.de/food-future-lab/reallabor-markt-gesellschaft/)
 
 ## Thesis Supervision
 
