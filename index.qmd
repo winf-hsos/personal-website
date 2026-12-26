@@ -36,15 +36,21 @@ I was recently interviewed in "Ask your Prof!" format. Click on the image to vie
 [![](images/nicolas_ask_your_prof.png){width="200px"}](https://www.instagram.com/reel/DVV_PWXDSuG/)
 :::
 
-## A Teaser for the LiFi Project
+## A Trailer for the LiFi Project 2.0
 
-In our first-semester module *Digitization and Programming*, students build a small device that sends a file from one laptop to another with nothing but light. This short teaser introduces the project, and it is my first attempt at a video that is entirely computer-animated: Claude Opus 5.5 wrote the code that draws every frame, while the voice, the music and the parrot artwork were generated with other AI tools.
+In our first-semester module *Digitization and Programming*, students build a device that sends data from one computer to another with nothing but light, and learn along the way how computers work. The trailer introduces the project in about a minute and a half, starting with the beacon fires that carried messages from mountain to mountain in ancient times. It is in German, while the module itself is taught in English.
+
+{{< video https://www.youtube.com/watch?v=9JU9BAYEI3I title="Trailer for the LiFi Project 2.0" >}}
+
+*AI in the video: voice, music and sound effects generated with ElevenLabs, animations made with Blender and Manim and programmed with the help of an AI agent.*
+
+For comparison, this is the first teaser from October 2026, my first attempt at a video that is entirely computer-animated. Claude Opus 5.5 wrote the code that draws every frame, while the voice, the music and the parrot artwork were generated with other AI tools. For the new trailer I worked with Claude Opus 5.6.
 
 ```{=html}
 <div style="text-align: center;">
 <video controls preload="metadata" playsinline poster="media/lifi-teaser-poster.jpg"
        style="width: 280px; max-width: 100%; border-radius: 8px;"
-       aria-label="Teaser video for the LiFi Project, 27 seconds">
+       aria-label="First teaser video for the LiFi Project, 27 seconds">
   <source src="media/lifi-teaser.mp4" type="video/mp4">
 </video>
 </div>
