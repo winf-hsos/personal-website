@@ -19,9 +19,17 @@ I was recently interviewed in “Ask your Prof!” format. Click on the image to
 
 [![](images/nicolas_ask_your_prof.png)](https://www.instagram.com/reel/DVV_PWXDSuG/)
 
-## A Teaser for the LiFi Project
+## A Trailer for the LiFi Project 2.0
 
-In our first-semester module *Digitization and Programming*, students build a small device that sends a file from one laptop to another with nothing but light. This short teaser introduces the project, and it is my first attempt at a video that is entirely computer-animated: Claude Opus 5.5 wrote the code that draws every frame, while the voice, the music and the parrot artwork were generated with other AI tools.
+In our first-semester module *Digitization and Programming*, students build a device that sends data from one computer to another with nothing but light, and learn along the way how computers work. The trailer introduces the project in about a minute and a half, starting with the beacon fires that carried messages from mountain to mountain in ancient times. It is in German, while the module itself is taught in English.
+
+# Ein Fehler ist aufgetreten.
+
+JavaScript kann nicht ausgeführt werden.
+
+*AI in the video: voice, music and sound effects generated with ElevenLabs, animations made with Blender and Manim and programmed with the help of an AI agent.*
+
+For comparison, this is the first teaser from October 2026, my first attempt at a video that is entirely computer-animated. Claude Opus 5.5 wrote the code that draws every frame, while the voice, the music and the parrot artwork were generated with other AI tools. For the new trailer I worked with Claude Opus 5.6.
 
 Everything about the project is on the [course website](https://hands-on-computer-science.de/cs/en/projects/lifi/).
 
