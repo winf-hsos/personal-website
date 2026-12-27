@@ -30,11 +30,13 @@ Within this project, my team and I explore how an AI-based virtual shopping assi
 
 - Zmijewski, P., & **Meseth, N.** “Evaluation of Bayesian Optimization Applied to Discrete-Event Simulation” (2020).
 
-- Kirchhof, P., & **Meseth, N.** “A Survey on the Use of Simulation in German Healthcare.” *Proceedings of the 2012 Winter Simulation Conference (WSC)* (2012), pp. 1–10. [doi:10.1109/WSC.2012.6465026](https://doi.org/10.1109/WSC.2012.6465026)
+- Kirchhof, P., & **Meseth, N.** “A Survey on the Use of Simulation in German Healthcare.” *Proceedings of the 2012 Winter Simulation Conference (WSC)* (2012), pp. 1–10. [doi:10.1109/WSC.2012.6465026](https://doi.org/10.1109/WSC.2012.6465026) · [PDF](https://informs-sim.org/wsc12papers/includes/files/con239.pdf)
+
+- Kirchhof, P., & **Meseth, N.** “Graphical Object Oriented Simulation with SIMIO.” *Industrial Simulation Conference (ISC 2010)*, Budapest (2010). [PDF](https://www.eurosis.org/cms/files/conf/isc/ISC2010BOOK.pdf#page=22)
 
 - **Meseth, N.**, Kirchhof, P., & Witte, T. “XML-Based DEVS Modeling and Interpretation.” *Proceedings of the 2009 Spring Simulation Multiconference (SpringSim ‘09)* (2009).
 
-- Kirchhof, P., **Meseth, N.**, & Witte, T. “Simulation Based Evaluation of the Workload Control Concept for a Company of the Automobile Industry.” *2008 Winter Simulation Conference (WSC)* (2008), pp. 1856–1862. [doi:10.1109/WSC.2008.4736275](https://doi.org/10.1109/WSC.2008.4736275)
+- Kirchhof, P., **Meseth, N.**, & Witte, T. “Simulation Based Evaluation of the Workload Control Concept for a Company of the Automobile Industry.” *2008 Winter Simulation Conference (WSC)* (2008), pp. 1856–1862. [doi:10.1109/WSC.2008.4736275](https://doi.org/10.1109/WSC.2008.4736275) · [PDF](https://www.informs-sim.org/wsc08papers/228.pdf)
 
 - **Meseth, N.**, Kirchhof, P., & Witte, T. “An XML-Based Language for DEVS Components.” *2008 Winter Simulation Conference (WSC)* (2008), p. 2948. [doi:10.1109/WSC.2008.4736438](https://doi.org/10.1109/WSC.2008.4736438)
 
@@ -72,7 +74,7 @@ Within this project, my team and I explore how an AI-based virtual shopping assi
 - Oct 2020
   Zum Glück zurück nach OsnabrückPortrait, Typisch Osnabrück[Article](https://www.typisch-osnabrueck.de/archiv-und-was-machst-du-so/zum-glueck-zurueck-nach-osnabrueck/)
 - May 2020
-  Campusbier per LastenradNews-Blast[Article](https://www.news-blast.com/2020/05/campusbier-per-lastenrad/)
+  Campusbier per LastenradOsnabrück University of Applied Sciences[News](https://www.hs-osnabrueck.de/nachrichten/2020/05/campusbier-per-lastenrad/)
 - Apr 2020
   „E-Mails sind mir zu unflexibel.“Podcast Hochschulstimmen, episode 14[Listen](https://hochschulstimmen.podigee.io/14-neue-episode)
 
