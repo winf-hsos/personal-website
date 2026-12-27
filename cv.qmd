@@ -33,4 +33,4 @@ description: "Summary of the Curriculum Vitae of Prof. Dr. Nicolas Meseth"
 
 ## Academic Service
 
-- **2020, 2024, 2027** — Member of the International Programme Committee, ECMS International Conference on Modelling and Simulation ([2020](https://www.scs-europe.net/conf/ecms2020/ecms2020proceedings.pdf#page=10), [2024](https://www.scs-europe.net/conf/ecms2024/ecms2024proceedings.pdf#page=15), [2027](https://scs-europe.net/conf/ecms2027/ipc-members/))
+- **since 2009** — Member of the International Programme Committee, ECMS International Conference on Modelling and Simulation ([2009](https://www.scs-europe.net/conf/ecms2009/committee.html), [2027](https://scs-europe.net/conf/ecms2027/ipc-members/))
